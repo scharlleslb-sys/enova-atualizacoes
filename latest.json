@@ -1,7 +1,7 @@
 {
-  "version": "0.37.5",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.5-x64.exe",
-  "sha256": "0206ab84dd44588d181b6efa5d663d34574721a82d8535f26bcf0e4ca31c76c4",
-  "signature": "egNkELTgCZkwhZUWx3pESbGyMwCjsXLTOI3-zTu1ce8itS0x1kGhl8J8oq8PVcVyIlrvLXUMaAmen6LWopHbwA",
-  "notes": "Manutenção: BitLocker (ver estado e desligar em todos os discos)."
+  "version": "0.37.6",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.6-x64.exe",
+  "sha256": "7cbfba809dc9fa1d5ba36210910297ee2e0b863b16da2731626e17ca45addf02",
+  "signature": "_nhQYPfTiMHCH2dQygHcGs90JxVMHqbFEPkPTBSlQdBhUY0f2elBRv7lRGRqC20NMCnlBaSsPf9Cj8-WjjkV9w",
+  "notes": "Download com novas tentativas; lista de apps do Windows mais rápida em PCs lentos."
 }
