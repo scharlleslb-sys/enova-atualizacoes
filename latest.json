@@ -1,7 +1,7 @@
 {
-  "version": "0.36.5",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.36.5-x64.exe",
-  "sha256": "a0e2fe5c2bf960d64042cf6c45edb527df1094f6f044d1f58fb7166de114c4ca",
-  "signature": "hRgoFMdeHe1X74H0WuktszDwh9nQFhlBv4ue09qiqN6jyVETVFWaa15sl8G_ciGO9aEMkfbvM9vmqGRuinIJOQ",
-  "notes": "Botão de atualização ativado."
+  "version": "0.36.6",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.36.6-x64.exe",
+  "sha256": "f9bd7a93fb720bd9788093ea84eb24ac7809bcfcfbc1dde190e814d5a38ed9d2",
+  "signature": "Ix9ErKqemH3Yn4wAczuZwvqMh0tT76yO1U44dVWCJ2YTI3Uj6aH7fhn1OQoNjjNxx7KMCadxwbQ6egl0QcBQbw",
+  "notes": "Cartão de atualizações em Configurações, aviso de nova versão e perfil de tela fixo ao reiniciar."
 }
