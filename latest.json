@@ -1,7 +1,7 @@
 {
-  "version": "0.36.7",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.36.7-x64.exe",
-  "sha256": "182af24a4c0183072991f89e7487a4f968d365cdc6c9d29c01cf254a686242b2",
-  "signature": "4VcDdW7Q7W0RFIZI7BqgqI352YRCjBhBvZGgq3_-EIBmRTJ4WctoqMp4KjWDO15hKfi9zU29TGm7ecUzc2CiDg",
-  "notes": "Central de Desempenho centralizada, cartões de hardware duplicados removidos e mensagens de erro claras ao aplicar ajustes."
+  "version": "0.36.8",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.36.8-x64.exe",
+  "sha256": "366792bc23f208820684e8f9ec813aa3c95c8c96e82401a2b7ba0dd1c36db1ce",
+  "signature": "mTjl-fb2e5UcYS6a6xuHPuqMpYbboY50KuQhneNFyiGgjr2n-mUEWK-n991JMU7HwM8yB-qUA_OuYyenKqvwQA",
+  "notes": "Assistente sem a etapa de Drivers e Windows Update; Widgets bloqueados pelo Windows deixam de contar na nota; mensagens de erro mais claras."
 }
