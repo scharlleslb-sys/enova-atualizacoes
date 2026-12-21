@@ -1,7 +1,7 @@
 {
-  "version": "0.37.6",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.6-x64.exe",
-  "sha256": "7cbfba809dc9fa1d5ba36210910297ee2e0b863b16da2731626e17ca45addf02",
-  "signature": "_nhQYPfTiMHCH2dQygHcGs90JxVMHqbFEPkPTBSlQdBhUY0f2elBRv7lRGRqC20NMCnlBaSsPf9Cj8-WjjkV9w",
-  "notes": "Download com novas tentativas; lista de apps do Windows mais rápida em PCs lentos."
+  "version": "0.37.7",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.7-x64.exe",
+  "sha256": "c7dfcfa1ed9ba5f43b4911ea70ec36331ff4feea0358e83d85c13f51eee033b6",
+  "signature": "AHQaYmOnywUCSwp00yjQ773M_6ZMN3RoQ-Xa9HDyYiQ8U5Cs4wQS_agMrGcdwIdHEvOaGqDmlHB45Z8qNLQLzQ",
+  "notes": "Spooler de impressão protegido: nunca é desativado; reativado automaticamente se estiver desativado."
 }
