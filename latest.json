@@ -1,7 +1,7 @@
 {
-  "version": "0.36.9",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.36.9-x64.exe",
-  "sha256": "e4a84e80df1c6844581e74618e8a3d0513b67151f0bc00fbe0cbaed7a4f0fd09",
-  "signature": "9Je6pDDO7uIVeLQLhvZuK822hPnQfLf2_wL_y94JAwz2t57uOn0C_vv7xtw5qNYWvKzJXUN7OMGVB_jyW90Wag",
-  "notes": "Ajustes que o Windows bloqueia (como Widgets) passam a ser lembrados como bloqueados, sem perder nota nem ser oferecidos de novo."
+  "version": "0.37.0",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.0-x64.exe",
+  "sha256": "831d9bbe02d4cc4048306f0aa5c1dd98cd7895e9da9ef98215e33134566b4b25",
+  "signature": "hzpmWw-vszn2puikJRpgPt-LYF9Lr0xgSuQR8mCvzKHft2dITdOtoRsQu-fN5Ssoy1LPwP2RTHf7E984gKFmqg",
+  "notes": "Envio automático de relatórios de erro (com aviso e opção de desligar), verificação de atualização a cada 6 horas com aviso ao lado do relógio."
 }
