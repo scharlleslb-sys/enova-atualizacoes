@@ -1,7 +1,7 @@
 {
-  "version": "0.37.2",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.2-x64.exe",
-  "sha256": "e52f097235098ec641a21b68b41e0ca376660718a35962dced40bc33544e7d07",
-  "signature": "G1NkL964FYi2zL0GKur5v7Wx9nfgGXM5L-BsbYzNqpC7VZCp1ci2PJtGoE9HGwhjha_NdRGXZY4KmDpr5MVoeg",
-  "notes": "O botão de atualização sempre mostra um resultado (verificando, versão mais recente ou erro)."
+  "version": "0.37.3",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.3-x64.exe",
+  "sha256": "8ff4d1bdcd2813161ef772bcf112ab05a5a7909a75622992ab4181217e4c7bc6",
+  "signature": "bhxN4aTcidPgOAnP-76nhRH6r_10y102-Jfpru5dRfTUQlqw34xdsKwQkCzQLfAZnWr3PtT2wIUrKJIskVvzNA",
+  "notes": "Análise mais rápida em PCs modestos: leituras do Windows em paralelo, sem repetir e com andamento na tela inicial."
 }
