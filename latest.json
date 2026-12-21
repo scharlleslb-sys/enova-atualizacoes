@@ -1,7 +1,7 @@
 {
-  "version": "0.37.15",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.15-x64.exe",
-  "sha256": "d697d05848f363ac3cae4c0ed2dd4bdbce0efa120d52385d99f89fbe6aa9ebda",
-  "signature": "n4Kobic17oct3yxsjVqrktXHwqLGU8ar6QrqC5BnYBCkfvLHzvTMI6XVTEylTS0rC9E2dWCRbd68i58eDrxYbQ",
-  "notes": "Tela de bloqueio Enova na Personalização e no Assistente."
+  "version": "0.37.16",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.16-x64.exe",
+  "sha256": "6610d3b6fa59cfc5e848a460703d2163dbd97867b1b881d4a2c284b6c39bf808",
+  "signature": "vgMuGh-m1dm9V82RfpFOspkgQH8yzjTHLRGGSdkIj7atiz7cvdCO8iS1zxW-CJ-A9gRPDQxlo_6SKUowHfTUEA",
+  "notes": "Novo papel de parede Enova Optimizer Pro como padrão."
 }
