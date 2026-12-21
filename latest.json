@@ -1,7 +1,7 @@
 {
-  "version": "0.37.30",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.30-x64.exe",
-  "sha256": "d3d574cb380e1e8deb28e714b6b18ebf21773754945ce0c4195e3026e3477fec",
-  "signature": "TrwKDUpTliszqINlRBG7QuhJfQWsLzkGSA0Q0L2bUMvmghj_6feJmbIOIY5r4wVPUSIiFHjy9MFExDyq_J4lTg",
-  "notes": "Monitor de jogos: valores com espaço fixo, sem ficar se mexendo."
+  "version": "0.37.31",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.31-x64.exe",
+  "sha256": "4e23c49404256fee5a4d20f97d35c3549a01baca8760e928d06c997d1f5faa6b",
+  "signature": "7XYMlKZGs9SLOVY7NAsgGMXcaxcEnYA5LalPRF8xFmYNd5K7WAUd2Jbn1tLJAr8b7KFz2r39XMMyK7CDnFFO3Q",
+  "notes": "Monitor de jogos: VRAM no grupo da GPU."
 }
