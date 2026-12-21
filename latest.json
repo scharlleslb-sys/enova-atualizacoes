@@ -1,7 +1,7 @@
 {
-  "version": "0.37.4",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.4-x64.exe",
-  "sha256": "be03f1f26266976475b763476f8f950e02bea253d10acb3b5b8a6240a7c79696",
-  "signature": "CWQ5cvqTltVmAPU3eoxt3ai6BlHFObVMumLM0fKJjDe6ogyGXnYf--FivkZKHZ8Fu5nPC9h8gJ_94QjQ52tB5Q",
-  "notes": "Drivers: dispositivo desconhecido sem driver agora aparece no Gerenciador de Drivers; contagem unificada com o Início."
+  "version": "0.37.5",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.5-x64.exe",
+  "sha256": "0206ab84dd44588d181b6efa5d663d34574721a82d8535f26bcf0e4ca31c76c4",
+  "signature": "egNkELTgCZkwhZUWx3pESbGyMwCjsXLTOI3-zTu1ce8itS0x1kGhl8J8oq8PVcVyIlrvLXUMaAmen6LWopHbwA",
+  "notes": "Manutenção: BitLocker (ver estado e desligar em todos os discos)."
 }
