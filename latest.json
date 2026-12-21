@@ -1,7 +1,7 @@
 {
-  "version": "0.37.19",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.19-x64.exe",
-  "sha256": "02f90cfb9325756a6e292ad139948cc58882585b8e1c25bf5d159658d04a5503",
-  "signature": "pZ8tnJejmCXj00-ICmQYqWqGF2dvRcBos2p7-vpBhzsU3grWKLBIOgT8-Phr3Sb15nMOaT3APWFpbgQzHeQq_g",
-  "notes": "Planos Enova: vídeo e suspensão sempre em Nunca."
+  "version": "0.37.27",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.27-x64.exe",
+  "sha256": "b927588491dca66decb816f63604194a7a450e6e7524c6883f98a4884a9f2013",
+  "signature": "QN_LE7GyEAqmybrheFYusEwAOhjnZS_0ow_joKU3yJV_UeOn-MncxbkBHeYDtbWqkVxwBrAoiqQb6f6MUSF12g",
+  "notes": "Monitor de jogos redesenhado: fundo completo, quadros alinhados e leitura melhor."
 }
