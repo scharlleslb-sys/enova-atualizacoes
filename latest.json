@@ -1,7 +1,7 @@
 {
-  "version": "0.37.0",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.0-x64.exe",
-  "sha256": "831d9bbe02d4cc4048306f0aa5c1dd98cd7895e9da9ef98215e33134566b4b25",
-  "signature": "hzpmWw-vszn2puikJRpgPt-LYF9Lr0xgSuQR8mCvzKHft2dITdOtoRsQu-fN5Ssoy1LPwP2RTHf7E984gKFmqg",
-  "notes": "Envio automático de relatórios de erro (com aviso e opção de desligar), verificação de atualização a cada 6 horas com aviso ao lado do relógio."
+  "version": "0.37.1",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.1-x64.exe",
+  "sha256": "fe8c3e9554e2a83c38fb392316d7a36a1b820f1d2330badd57bb70255a31de4c",
+  "signature": "UcMonvQ1ECViyNmXvWUelVPdTBMoQgma9A7ZNiEkoCG5wsVBfUP47lnQ-bBlmlJzqa2YrMdQ8j-yNLA8EMIP8A",
+  "notes": "Foto de perfil só em conta local (offline) e bloqueio do Windows tratado sem erro; relatórios de erro sem identificador da conta."
 }
