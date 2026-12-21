@@ -1,7 +1,7 @@
 {
-  "version": "0.37.1",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.1-x64.exe",
-  "sha256": "fe8c3e9554e2a83c38fb392316d7a36a1b820f1d2330badd57bb70255a31de4c",
-  "signature": "UcMonvQ1ECViyNmXvWUelVPdTBMoQgma9A7ZNiEkoCG5wsVBfUP47lnQ-bBlmlJzqa2YrMdQ8j-yNLA8EMIP8A",
-  "notes": "Foto de perfil só em conta local (offline) e bloqueio do Windows tratado sem erro; relatórios de erro sem identificador da conta."
+  "version": "0.37.2",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.2-x64.exe",
+  "sha256": "e52f097235098ec641a21b68b41e0ca376660718a35962dced40bc33544e7d07",
+  "signature": "G1NkL964FYi2zL0GKur5v7Wx9nfgGXM5L-BsbYzNqpC7VZCp1ci2PJtGoE9HGwhjha_NdRGXZY4KmDpr5MVoeg",
+  "notes": "O botão de atualização sempre mostra um resultado (verificando, versão mais recente ou erro)."
 }
