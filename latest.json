@@ -1,7 +1,7 @@
 {
-  "version": "0.37.17",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.17-x64.exe",
-  "sha256": "c3b387e2af9cf7cd125098f8758047833ba20bae5c5632801ace054865430706",
-  "signature": "OlTJx2IGIQ-kKcfJqiuHKGZn1Swe-v_72aoJJ01szPHAUq8OsO8OdWCRRfmLDtZwKX86v_i2LlVyYyxSl-fVQw",
-  "notes": "Tela de bloqueio em pasta própria, fora da lista de papéis de parede."
+  "version": "0.37.18",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.18-x64.exe",
+  "sha256": "ea4ae567528f6f3f07bb5dbb40a8c8273728791012720dd8bce59ec0b6f48ae9",
+  "signature": "SmQDUDLGDvNTbDZ4tJElynSmTOWnJGR32npYKwhBP43pkvErKxXKZQnb4uGNAKIYQ5TNW8Xzh4-ynaUarv4Fpg",
+  "notes": "Inicialização: aba Segundo plano com apps da Loja, logos e seleção em lote."
 }
