@@ -1,7 +1,7 @@
 {
-  "version": "0.37.8",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.8-x64.exe",
-  "sha256": "c5505d3673007fe9698724dc7149b9772287a8b8bbd70d6617ba007aff8ee9ef",
-  "signature": "hrN0Lu0tkXASCjc4rcKRCV1X7nq7jv6RQkTva0HOj-g26GE-9BEhQJz_Dus_cE5ahZEdOSx4_BBAc_IpyaTEvQ",
-  "notes": "Inicialização: sem itens protegidos; escolha livre com aviso nos sensíveis."
+  "version": "0.37.11",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.11-x64.exe",
+  "sha256": "60a648b025c5f2b1fc7df3f56fe63ee66b639d76ceef3d50089c39b0df3444c7",
+  "signature": "jKwOOr4nuhfu2-DGDuixKNFVe9AFOLb91C-7z6pB2-tZkxqxzfjvSWnZ8yNw7Uq8MIEJkNyCshtcpJ23Oc1WAw",
+  "notes": "Padrão de cores na Personalização e no Assistente; VLC com link direto de reserva."
 }
