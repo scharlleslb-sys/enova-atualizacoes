@@ -1,7 +1,7 @@
 {
-  "version": "0.37.29",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.29-x64.exe",
-  "sha256": "d83e146b8f6cc22d8a148fb5becd12ad4ceaad734d5889fc5a04fc64bfcd3679",
-  "signature": "clmiIxWyW7oEnF2cpVbcuOwbKRyoZQdcVknmUWNMuBUXEdD8RMYO3S5vvpS_psQVs_JflHkxsX_oRELMiOtLEA",
-  "notes": "Monitor de jogos sem a linha verde na borda; quadro do sensor com textos novos."
+  "version": "0.37.30",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.30-x64.exe",
+  "sha256": "d3d574cb380e1e8deb28e714b6b18ebf21773754945ce0c4195e3026e3477fec",
+  "signature": "TrwKDUpTliszqINlRBG7QuhJfQWsLzkGSA0Q0L2bUMvmghj_6feJmbIOIY5r4wVPUSIiFHjy9MFExDyq_J4lTg",
+  "notes": "Monitor de jogos: valores com espaço fixo, sem ficar se mexendo."
 }
