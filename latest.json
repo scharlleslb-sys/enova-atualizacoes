@@ -1,7 +1,7 @@
 {
-  "version": "0.37.12",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.12-x64.exe",
-  "sha256": "985f11d377c5a179bf93661e55b34d4666152ceb3afef753b9d6f5570212af0b",
-  "signature": "o7-k0AnvsH03N8pKrjw7xrkw3yvB0NzQRiKrc7ufxPlLBZAQyKqG3Gl4edAzkFN71UBgpW8_lqj7WtMaTEmvyg",
-  "notes": "Otimização Avançada esconde ajustes de outra versão do Windows."
+  "version": "0.37.14",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.14-x64.exe",
+  "sha256": "a5754c98dc5fbc8ae4a9c21f8defa02afc481d22deb32a484182d6651ad895ce",
+  "signature": "EgZbsi78ydzZBMDw86d2e5WDWfHKJ5Otvtexsw2HIX6EXeFMvdre_k1NbIB0EUz3K5f_f-bPRgm9QxnmWJjxXQ",
+  "notes": "Otimização Avançada: cartões clicáveis, selecionar opcionais/tudo, apps em segundo plano; VLC pelo repositório oficial."
 }
