@@ -1,7 +1,7 @@
 {
-  "version": "0.37.3",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.3-x64.exe",
-  "sha256": "8ff4d1bdcd2813161ef772bcf112ab05a5a7909a75622992ab4181217e4c7bc6",
-  "signature": "bhxN4aTcidPgOAnP-76nhRH6r_10y102-Jfpru5dRfTUQlqw34xdsKwQkCzQLfAZnWr3PtT2wIUrKJIskVvzNA",
-  "notes": "Análise mais rápida em PCs modestos: leituras do Windows em paralelo, sem repetir e com andamento na tela inicial."
+  "version": "0.37.4",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.4-x64.exe",
+  "sha256": "be03f1f26266976475b763476f8f950e02bea253d10acb3b5b8a6240a7c79696",
+  "signature": "CWQ5cvqTltVmAPU3eoxt3ai6BlHFObVMumLM0fKJjDe6ogyGXnYf--FivkZKHZ8Fu5nPC9h8gJ_94QjQ52tB5Q",
+  "notes": "Drivers: dispositivo desconhecido sem driver agora aparece no Gerenciador de Drivers; contagem unificada com o Início."
 }
