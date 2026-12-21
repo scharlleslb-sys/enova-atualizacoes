@@ -1,7 +1,7 @@
 {
-  "version": "0.37.7",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.7-x64.exe",
-  "sha256": "c7dfcfa1ed9ba5f43b4911ea70ec36331ff4feea0358e83d85c13f51eee033b6",
-  "signature": "AHQaYmOnywUCSwp00yjQ773M_6ZMN3RoQ-Xa9HDyYiQ8U5Cs4wQS_agMrGcdwIdHEvOaGqDmlHB45Z8qNLQLzQ",
-  "notes": "Spooler de impressão protegido: nunca é desativado; reativado automaticamente se estiver desativado."
+  "version": "0.37.8",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.8-x64.exe",
+  "sha256": "c5505d3673007fe9698724dc7149b9772287a8b8bbd70d6617ba007aff8ee9ef",
+  "signature": "hrN0Lu0tkXASCjc4rcKRCV1X7nq7jv6RQkTva0HOj-g26GE-9BEhQJz_Dus_cE5ahZEdOSx4_BBAc_IpyaTEvQ",
+  "notes": "Inicialização: sem itens protegidos; escolha livre com aviso nos sensíveis."
 }
