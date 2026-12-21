@@ -1,7 +1,7 @@
 {
-  "version": "0.37.16",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.16-x64.exe",
-  "sha256": "6610d3b6fa59cfc5e848a460703d2163dbd97867b1b881d4a2c284b6c39bf808",
-  "signature": "vgMuGh-m1dm9V82RfpFOspkgQH8yzjTHLRGGSdkIj7atiz7cvdCO8iS1zxW-CJ-A9gRPDQxlo_6SKUowHfTUEA",
-  "notes": "Novo papel de parede Enova Optimizer Pro como padrão."
+  "version": "0.37.17",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.17-x64.exe",
+  "sha256": "c3b387e2af9cf7cd125098f8758047833ba20bae5c5632801ace054865430706",
+  "signature": "OlTJx2IGIQ-kKcfJqiuHKGZn1Swe-v_72aoJJ01szPHAUq8OsO8OdWCRRfmLDtZwKX86v_i2LlVyYyxSl-fVQw",
+  "notes": "Tela de bloqueio em pasta própria, fora da lista de papéis de parede."
 }
