@@ -1,7 +1,7 @@
 {
-  "version": "0.37.11",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.11-x64.exe",
-  "sha256": "60a648b025c5f2b1fc7df3f56fe63ee66b639d76ceef3d50089c39b0df3444c7",
-  "signature": "jKwOOr4nuhfu2-DGDuixKNFVe9AFOLb91C-7z6pB2-tZkxqxzfjvSWnZ8yNw7Uq8MIEJkNyCshtcpJ23Oc1WAw",
-  "notes": "Padrão de cores na Personalização e no Assistente; VLC com link direto de reserva."
+  "version": "0.37.12",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.12-x64.exe",
+  "sha256": "985f11d377c5a179bf93661e55b34d4666152ceb3afef753b9d6f5570212af0b",
+  "signature": "o7-k0AnvsH03N8pKrjw7xrkw3yvB0NzQRiKrc7ufxPlLBZAQyKqG3Gl4edAzkFN71UBgpW8_lqj7WtMaTEmvyg",
+  "notes": "Otimização Avançada esconde ajustes de outra versão do Windows."
 }
