@@ -1,7 +1,7 @@
 {
-  "version": "0.37.27",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.27-x64.exe",
-  "sha256": "b927588491dca66decb816f63604194a7a450e6e7524c6883f98a4884a9f2013",
-  "signature": "QN_LE7GyEAqmybrheFYusEwAOhjnZS_0ow_joKU3yJV_UeOn-MncxbkBHeYDtbWqkVxwBrAoiqQb6f6MUSF12g",
-  "notes": "Monitor de jogos redesenhado: fundo completo, quadros alinhados e leitura melhor."
+  "version": "0.37.29",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.29-x64.exe",
+  "sha256": "d83e146b8f6cc22d8a148fb5becd12ad4ceaad734d5889fc5a04fc64bfcd3679",
+  "signature": "clmiIxWyW7oEnF2cpVbcuOwbKRyoZQdcVknmUWNMuBUXEdD8RMYO3S5vvpS_psQVs_JflHkxsX_oRELMiOtLEA",
+  "notes": "Monitor de jogos sem a linha verde na borda; quadro do sensor com textos novos."
 }
