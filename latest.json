@@ -1,7 +1,7 @@
 {
-  "version": "0.36.6",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.36.6-x64.exe",
-  "sha256": "f9bd7a93fb720bd9788093ea84eb24ac7809bcfcfbc1dde190e814d5a38ed9d2",
-  "signature": "Ix9ErKqemH3Yn4wAczuZwvqMh0tT76yO1U44dVWCJ2YTI3Uj6aH7fhn1OQoNjjNxx7KMCadxwbQ6egl0QcBQbw",
-  "notes": "Cartão de atualizações em Configurações, aviso de nova versão e perfil de tela fixo ao reiniciar."
+  "version": "0.36.7",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.36.7-x64.exe",
+  "sha256": "182af24a4c0183072991f89e7487a4f968d365cdc6c9d29c01cf254a686242b2",
+  "signature": "4VcDdW7Q7W0RFIZI7BqgqI352YRCjBhBvZGgq3_-EIBmRTJ4WctoqMp4KjWDO15hKfi9zU29TGm7ecUzc2CiDg",
+  "notes": "Central de Desempenho centralizada, cartões de hardware duplicados removidos e mensagens de erro claras ao aplicar ajustes."
 }
