@@ -1,7 +1,7 @@
 {
-  "version": "0.37.34",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.34-x64.exe",
-  "sha256": "f26dd1c835fb6079a2a06575382a9c8f594f137e7e1cf8b30280b5e7526a616b",
-  "signature": "S26KoJ2t8X-HVLKU0WhQo6k4MqG7NfxwXTVAh42N0ECkQbx4OyEUi5OANAb5HYaY4dVoXm4bQg2uNp9bA814zA",
-  "notes": "Otimização Avançada: botão Selecionar tudo para desfazer e Desfazer marcados."
+  "version": "0.37.35",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.35-x64.exe",
+  "sha256": "7055f47f907ed17343dc560feca5049a388552b67c23c6820ce892fc4e1b92fe",
+  "signature": "SWW9Bh5kHnV9vhshVRkzvYTJ2mnmXGxgCxgMoYA6ob3ee0Cz4WHojG_eKm1jyCtua4IuZ_rQlTNiCUHpGoc8PA",
+  "notes": "Novo papel de parede padrão do Enova Optimizer Pro."
 }
