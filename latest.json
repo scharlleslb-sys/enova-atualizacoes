@@ -1,7 +1,7 @@
 {
-  "version": "0.37.31",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.31-x64.exe",
-  "sha256": "4e23c49404256fee5a4d20f97d35c3549a01baca8760e928d06c997d1f5faa6b",
-  "signature": "7XYMlKZGs9SLOVY7NAsgGMXcaxcEnYA5LalPRF8xFmYNd5K7WAUd2Jbn1tLJAr8b7KFz2r39XMMyK7CDnFFO3Q",
-  "notes": "Monitor de jogos: VRAM no grupo da GPU."
+  "version": "0.37.32",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.32-x64.exe",
+  "sha256": "e9c7ba92235d9e8d11bb18fe287d847cf6ac9322331ccdce07ebd6a6e6a9eec0",
+  "signature": "rZn29s4ClGtKCqFeOh6QJg1RzakqfMzlgXNdpeiI09ZV0UgP7YhtMn9WnvuyiPAtS5cKiWtrpXIofCz3EgRjcw",
+  "notes": "Corrige o aviso falso de atualização do Google Chrome na Central de Instalação."
 }
