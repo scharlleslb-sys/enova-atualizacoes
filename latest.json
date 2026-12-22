@@ -1,7 +1,7 @@
 {
-  "version": "0.37.32",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.32-x64.exe",
-  "sha256": "e9c7ba92235d9e8d11bb18fe287d847cf6ac9322331ccdce07ebd6a6e6a9eec0",
-  "signature": "rZn29s4ClGtKCqFeOh6QJg1RzakqfMzlgXNdpeiI09ZV0UgP7YhtMn9WnvuyiPAtS5cKiWtrpXIofCz3EgRjcw",
-  "notes": "Corrige o aviso falso de atualização do Google Chrome na Central de Instalação."
+  "version": "0.37.33",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.33-x64.exe",
+  "sha256": "b162a95afa59b3db819f7caec06336f093ffdb3911f281ea1c66d6b9c66789c8",
+  "signature": "Q1s4NF2fvjylDnAMTNQDbFbu26jfuPZRcZUIgKvLZ-HbuYGsYuB72IU9EwWDsjaMz9fRW-smDTLaazesajltSA",
+  "notes": "Corrige o aviso falso de atualização do Google Chrome (limpa a consulta antiga guardada)."
 }
