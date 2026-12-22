@@ -1,7 +1,7 @@
 {
-  "version": "0.37.33",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.33-x64.exe",
-  "sha256": "b162a95afa59b3db819f7caec06336f093ffdb3911f281ea1c66d6b9c66789c8",
-  "signature": "Q1s4NF2fvjylDnAMTNQDbFbu26jfuPZRcZUIgKvLZ-HbuYGsYuB72IU9EwWDsjaMz9fRW-smDTLaazesajltSA",
-  "notes": "Corrige o aviso falso de atualização do Google Chrome (limpa a consulta antiga guardada)."
+  "version": "0.37.34",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.34-x64.exe",
+  "sha256": "f26dd1c835fb6079a2a06575382a9c8f594f137e7e1cf8b30280b5e7526a616b",
+  "signature": "S26KoJ2t8X-HVLKU0WhQo6k4MqG7NfxwXTVAh42N0ECkQbx4OyEUi5OANAb5HYaY4dVoXm4bQg2uNp9bA814zA",
+  "notes": "Otimização Avançada: botão Selecionar tudo para desfazer e Desfazer marcados."
 }
