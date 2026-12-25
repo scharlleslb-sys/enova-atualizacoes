@@ -1,7 +1,7 @@
 {
-  "version": "0.37.35",
-  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.35-x64.exe",
-  "sha256": "7055f47f907ed17343dc560feca5049a388552b67c23c6820ce892fc4e1b92fe",
-  "signature": "SWW9Bh5kHnV9vhshVRkzvYTJ2mnmXGxgCxgMoYA6ob3ee0Cz4WHojG_eKm1jyCtua4IuZ_rQlTNiCUHpGoc8PA",
-  "notes": "Novo papel de parede padrão do Enova Optimizer Pro."
+  "version": "0.37.36",
+  "url": "https://raw.githubusercontent.com/scharlleslb-sys/enova-atualizacoes/main/EnovaOptimizerPro-Setup-0.37.36-x64.exe",
+  "sha256": "8fd48b00f68daf1f840d76a07c15ce497ae51701537678abafb0d373622ad383",
+  "signature": "TDDtGAg_WVin6hcIi8Qh9Qttwcala-wJOBql2W6V4TPoI3kBSL2oxQ2fnm5_Vtsu7Esvo0J0lISApZW8_sBndA",
+  "notes": "Monitor de jogos: troca do perfil de cor ao sair do jogo."
 }
